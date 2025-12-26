@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Image serach</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="top-nav">
+    <nav>
+      <ul class="links">
+        <li><a href="Index.html">Google search</a></li>
+      </ul>
+    </nav>
+    </header>
+    
+    <main class="container">
+      <img src="google image.png" alt="">
+      
+      <form class="search-form" action="http://images.google.com/images" method="get" role="search">
+         <label for="q" class="visually-hidden">Search for images</label>
+        <input id="q" name="q" type="text" placeholder="Search for images" autocomplete="off" />
+        <div class="button-group"> 
+            <button type="submit">search</button>
+        </div>
+    </form>
+    </main>
+</body>
+</html>

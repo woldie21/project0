@@ -1,14 +1,35 @@
+<!doctype html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Google search</title>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Google search</title>
+  <link rel="stylesheet" href="style.css">
 </head>
-<body>  
-    <form action="https://www.google.com/search" method="get">
-        <input type="text" name="q" placeholder="Search Google">
+<body>
+  <header class="top-nav">
+    <nav>
+      <ul class="links">
+        <li><a href="Image_search.html">Image search</a></li>
+        <li><a href="Advanced_search.html">Advanced search</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <img src="google.png" alt="">
+    <form class="search-form" action="https://www.google.com/search" method="get" role="search">
+      <div class="search_box">
+
+         <label for="q" class="visually-hidden">Search query</label>
+         <input id="q" name="q" type="text" placeholder="" autocomplete="off" />
+         <span class="search-icon">🔍</span>
+      </div>
+      <div class="button-group">
         <button type="submit">Search</button>
+        <button type="submit" name="btnI" value="I'm Feeling Lucky">I'm Feeling Lucky</button>
+      </div>
     </form>
-    
+  </main>
 </body>
 </html>
